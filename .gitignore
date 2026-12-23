@@ -1,0 +1,37 @@
+# Shared infra runtime, cache, venv, and check reports
+_infra/.venv/
+_infra/.uv-cache/
+_infra/.python-local/
+_infra/checks/
+_infra/.pytest_cache/
+
+# Daily scratch scripts & generated outputs
+Daily/outputs/
+Daily/scripts/*
+!Daily/scripts/.gitkeep
+_tmp/
+
+# Secrets & machine-local credentials (never commit)
+.env
+.env.*
+*.key
+agent-kit/auth.json
+agent-kit/models.json
+agent-kit/models-store.json
+agent-kit/sessions/
+agent-kit/trust.json
+
+# Independent projects (each project manages its own git repo and .venv)
+projects/*
+!projects/_template/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

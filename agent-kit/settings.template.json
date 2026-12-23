@@ -1,0 +1,6 @@
+{
+  "packages": [
+    "npm:pi-subagents"
+  ],
+  "shellCommandPrefix": "export UV_CACHE_DIR='{{WS_ROOT}}/_infra/.uv-cache' UV_PYTHON_INSTALL_DIR='{{WS_ROOT}}/_infra/.python-local' http_proxy=\"${http_proxy:-$HTTP_PROXY}\" https_proxy=\"${https_proxy:-$HTTPS_PROXY}\" no_proxy=\"${no_proxy:-$NO_PROXY}\""
+}
